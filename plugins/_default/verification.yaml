@@ -1,0 +1,5 @@
+validators:
+  - name: pytest
+    command: [python, -m, pytest, "-q", "test.py"]
+    expected_exit: 0
+    timeout_s: 90

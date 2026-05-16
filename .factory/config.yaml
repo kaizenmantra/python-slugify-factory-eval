@@ -1,0 +1,14 @@
+# python-slugify-factory-eval — use case #1 measurement run
+# Target: Azure gpt-4o-for-coding, cost capped at $0.20/run.
+# Credentials resolved from ~/.env.aider via lgfactory.
+
+target_repo: kaizenmantra/python-slugify-factory-eval
+connector: azure
+deployment: gpt-4o-for-coding
+pricing:
+  input_per_token: 0.000005
+  output_per_token: 0.000015
+cost_cap_usd: 0.20
+max_output_tokens: 2000
+max_repair_attempts_per_class: 2
+plugins_dir: plugins
